@@ -1,0 +1,31 @@
+*Connect to database*
+
+<pre>
+var host = process.env['MONGO_NODE_DRIVER_HOST'] != null ? process.env['MONGO_NODE_DRIVER_HOST'] : 'localhost';
+var port = process.env['MONGO_NODE_DRIVER_PORT'] != null ? process.env['MONGO_NODE_DRIVER_PORT'] : mongo.Connection.DEFAULT_PORT;
+var db = new mongo.Db('node-mongo-examples', new mongo.Server(host, port, {}), {});@
+</pre>
+*Open DB*
+<pre>
+db.open(function(err, db){
+   //do some stuff
+   db.close();
+});
+</pre>
+*Access Collection*
+<pre>
+db.collection('collection-name', collection){
+  //do stuff using collection variable
+}
+</pre>
+*Find*
+<pre>
+collection.find(function(err, cursor) {
+                        cursor.each(function(err, item) {
+                            if(item != null) {//null signifies end of iterator
+                                sys.puts(sys.inspect(item));
+                                sys.puts("created at " + new Date(item._id.generationTime) + "\n");
+                            }
+                        });
+});
+</pre>

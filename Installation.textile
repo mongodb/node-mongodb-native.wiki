@@ -1,0 +1,10 @@
+h1. Package managers
+
+h2. Kiwi
+
+Run: <pre>kiwi install mongodb-native</pre>
+
+
+h2. npm
+
+Run: <pre>npm install mongodb</pre>

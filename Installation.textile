@@ -22,15 +22,17 @@ Run:
 
 bc. git clone http://github.com/christkv/node-mongodb-native.git
 
-use it  like:
+Use it  like:
 
 <pre>
 require.paths.unshift(__dirname); 
 
-var ObjectID= require('deps/node-mongodb-native/lib/mongodb/bson/bson').ObjectID;
+var http = require('http'); // http server if you like
+
 var mongo = require('deps/node-mongodb-native/lib/mongodb'); 
 
-var http = require('http'); // http server if you like
+//probably you might need the ObjectID later:
+//var ObjectID= require('deps/node-mongodb-native/lib/mongodb/bson/bson').ObjectID; 
 
 db = new mongo.Db(
          'database_name', //dbname
@@ -53,4 +55,7 @@ db.open(function(p_db)
  });
 
 });
+
+
+
 </pre>

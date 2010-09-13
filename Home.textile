@@ -1,3 +1,13 @@
+h1. Usage
+
+Before the usage in README.rdoc, you need to:
+
+<pre>
+var mongodb = require("mongodb"),
+    Db = mongodb.Db,
+    Server = mongodb.Server;
+</pre>
+
 h1. Community
 
 http://groups.google.com/group/node-mongodb-native

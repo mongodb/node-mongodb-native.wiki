@@ -8,3 +8,49 @@ Run: <pre>kiwi install mongodb-native</pre>
 h2. npm
 
 Run: <pre>npm install mongodb</pre>
+
+h2. native / manual 
+
+create a subfolder "deps"
+enter to it, clone it with github
+
+Run: 
+
+bc. cd deps
+
+Run: 
+
+bc. git clone http://github.com/christkv/node-mongodb-native.git
+
+use it  like:
+
+<pre>
+require.paths.unshift(__dirname); 
+
+var ObjectID= require('deps/node-mongodb-native/lib/mongodb/bson/bson').ObjectID;
+var mongo = require('deps/node-mongodb-native/lib/mongodb'); 
+
+var http = require('http'); // http server if you like
+
+db = new mongo.Db(
+         'database_name', //dbname
+         new mongo.Server(  'localhost', // host
+                                           27017 // port default 27017
+                                          , {}), {});
+db.addListener("error", function(error) {
+   sys.puts("Error connecting to mongo -- perhaps it isn't running?"); });
+
+db.open(function(p_db)
+{
+
+  yourapp.init(db,
+  function (){
+
+   http.createServer(function (req,res){
+    ...
+   }).listen(8080);
+
+ });
+
+});
+</pre>

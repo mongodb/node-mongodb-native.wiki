@@ -1,1 +1,3 @@
-Welcome to the node-mongodb-native wiki!
+h1. Community
+
+http://groups.google.com/group/node-mongodb-native

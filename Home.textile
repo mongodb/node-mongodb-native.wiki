@@ -11,3 +11,8 @@ var mongodb = require("mongodb"),
 h1. Community
 
 http://groups.google.com/group/node-mongodb-native
+
+
+A good place to look if you want to see the collection functions that available:
+https://github.com/christkv/node-mongodb-native/blob/master/lib/mongodb/collection.js
+

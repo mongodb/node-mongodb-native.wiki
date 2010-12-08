@@ -10,9 +10,11 @@ var mongodb = require("mongodb"),
 
 h1. Community
 
-http://groups.google.com/group/node-mongodb-native
+[[http://groups.google.com/group/node-mongodb-native]]
 
+h1. Tips
 
 A good place to look if you want to see the collection functions that available:
-https://github.com/christkv/node-mongodb-native/blob/master/lib/mongodb/collection.js
+
+[[https://github.com/christkv/node-mongodb-native/blob/master/lib/mongodb/collection.js]]
 

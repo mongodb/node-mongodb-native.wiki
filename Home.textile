@@ -1,4 +1,3 @@
-
 h1. Installation 
 
 npm install mongodb
@@ -22,6 +21,8 @@ h1. Tips
 A good place to look if you want to see the collection functions that available:
 
 [[https://github.com/christkv/node-mongodb-native/blob/master/lib/mongodb/collection.js]]
+
+client.bson_serializer.ObjectID(someHexString) to create an object id from a hex string
 
 h1. Installation 
 npm install mongodb

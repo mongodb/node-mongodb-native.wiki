@@ -1,3 +1,8 @@
+
+h1. Installation 
+
+npm install mongodb
+
 h1. Usage
 
 Before the usage in README.rdoc, you need to:

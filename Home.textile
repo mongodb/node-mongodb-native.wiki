@@ -18,3 +18,5 @@ A good place to look if you want to see the collection functions that available:
 
 [[https://github.com/christkv/node-mongodb-native/blob/master/lib/mongodb/collection.js]]
 
+h1. Installation 
+npm install mongodb

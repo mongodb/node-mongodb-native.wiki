@@ -14,9 +14,9 @@ db.open(function(err, db){
 </pre>
 *Access Collection*
 <pre>
-db.collection('collection-name', collection){
+db.collection('collection-name', function(err, collection){
   //do stuff using collection variable
-}
+});
 </pre>
 *Find*
 <pre>

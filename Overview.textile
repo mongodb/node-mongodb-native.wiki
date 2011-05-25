@@ -4,6 +4,10 @@ h1. Installation
 
 h1. Running the tests
 
+Before running *make test_all* or *make test_all_junit* make sure your mongo db bin directory is in the path so mongod can be executed
+
+For the *make test*, please ensure you have a mongodb instance running on the default db port as it does not bootstrap the server instances like *make test_all* or *make test_all_junit* does.
+
 There are a couple of different test running targets doing different things, this is mostly to simplify development as the replicaset tests take a long time to run. The targets are
 
 <pre><code>

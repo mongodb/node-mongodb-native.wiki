@@ -1,0 +1,29 @@
+h1. Installation 
+
+*npm install mongodb*
+
+h1. Running the tests
+
+There are a couple of different test running targets doing different things, this is mostly to simplify development as the replicaset tests take a long time to run. The targets are
+
+<pre><code>
+  make test              // builds the bson extension and runs the testsuite for all tests
+                         // minus the replicaset tests twice. Once using the js bson parser and
+                         // once using the native c++ parser
+  make test_all          // Runs all the tests including replicaset tests
+  make test_all_junit    // Runs all the tests including replicaset tests and puts junit.xml output in 
+                         // the ./output folder
+</code></pre>
+h1. Usage
+
+Before the usage in README.rdoc, you need to:
+
+<pre><code>
+var mongodb = require("mongodb"),
+    Db = mongodb.Db,
+    Server = mongodb.Server;
+</code></pre>
+
+h1. Community
+
+[[http://groups.google.com/group/node-mongodb-native]]

@@ -12,7 +12,7 @@ Run: <pre>npm install mongodb</pre>
 h2. native / manual 
 
 create a subfolder "deps"
-enter to it, clone it with github
+enter to it, clone it with git
 
 Run: 
 

@@ -1,4 +1,4 @@
-h1. Installation 
+h1. don't do that github!?! we trust you, how can you make these mistakes?
 
 *npm install mongodb*
 

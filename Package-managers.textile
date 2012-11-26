@@ -1,5 +1,3 @@
-h1. Package managers
-
 h2. npm
 
 Run: <pre>npm install mongodb</pre>

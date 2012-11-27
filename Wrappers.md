@@ -3,10 +3,14 @@ The goal of this page is to list most of them with a small description of their 
 If one is missing, please edit this wiki page.
 
 ## Mongoose
-Mongoose is a ODM that does a lot of magic for you.
+Mongoose is a ORM that does a lot of magic for you.
 
 * [Website](http://mongoosejs.com)
 * [Github](https://github.com/learnboost/mongoose)
+
+## MongoSkin
+Mongoskin is similar to the mongo shell syntax. It supports additional javascript method binding, which make it can act as a Model (in document way).
+* [Github](https://github.com/kissjs/node-mongoskin)
 
 ## Mongolian 
 Mongolian tries to replicate as much as possible the same syntax as the mongo shell. 

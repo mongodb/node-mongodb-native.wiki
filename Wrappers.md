@@ -13,6 +13,8 @@ Mongoskin is similar to the mongo shell syntax. It supports additional javascrip
 * [Github](https://github.com/kissjs/node-mongoskin)
 
 ## Mongolian 
+Note: _No longer maintained by author_
+
 Mongolian tries to replicate as much as possible the same syntax as the mongo shell. 
 
 * [Github](https://github.com/marcello3d/node-mongolian)
